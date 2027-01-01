@@ -1,0 +1,16 @@
+<!DOCTYPE RCC>
+<RCC version="1.0">
+    <qresource prefix="/themes">
+        <file alias="light.qss">light.qss</file>
+        <file alias="dark.qss">dark.qss</file>
+    </qresource>
+    <qresource prefix="/sql">
+        <file alias="03_queries.sql">../sql/03_queries.sql</file>
+    </qresource>
+    <!-- Satoshi: put the .ttf files in resources/fonts/ and uncomment
+    <qresource prefix="/fonts">
+        <file alias="Satoshi-Regular.ttf">fonts/Satoshi-Regular.ttf</file>
+        <file alias="Satoshi-Bold.ttf">fonts/Satoshi-Bold.ttf</file>
+    </qresource>
+    -->
+</RCC>

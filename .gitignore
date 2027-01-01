@@ -1,0 +1,6 @@
+# build output
+cmake-build-*/
+build/
+.idea/
+config.ini
+*.user
